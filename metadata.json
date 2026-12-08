@@ -1,0 +1,6 @@
+{
+  "name": "CampusTrace — Smart Campus Recovery System",
+  "description": "A modern full-stack campus lost and found recovery platform with smart item matching, recovery claims, notifications, and administrative analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
